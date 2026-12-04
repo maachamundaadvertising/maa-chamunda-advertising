@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dewas Times | Latest Dewas News, Local Updates & Headlines</title>
+  <meta name="description" content="Read the latest Dewas news, local updates, education, sports, crime, health, religion and administration news from Dewas, Madhya Pradesh on Dewas Times.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#102b4e">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Dewas Times | Latest Dewas News">
+  <meta property="og:description" content="Local news and important updates from Dewas city and district, Madhya Pradesh.">
+  <meta property="og:locale" content="en_IN">
+  <link rel="icon" href="images/logo maa chamunda.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="stylesheet" href="shared.css">
+  <link rel="stylesheet" href="dewas-times.css">
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"NewsMediaOrganization",
+    "name":"Dewas Times",
+    "url":"https://dewastimes.com/",
+    "inLanguage":["hi-IN","en-IN"],
+    "areaServed":["Dewas","Madhya Pradesh","India"],
+    "knowsAbout":["Dewas local news","Dewas city news","Dewas district news","education news","sports news","crime news","health news","religion news","administration and police news"]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="nav-shell">
+       <a class="brand" href="dewas-times.html" aria-label="dewas-times home"><img src="images/dewas times logo.png" alt="Dewas Times" width="200" height="200"></a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-navigation">
+        <i class="fa-solid fa-bars" aria-hidden="true"></i>
+      </button>
+      <nav class="primary-nav" id="primary-navigation" aria-label="Primary navigation">
+        <a href="#home">Home</a>
+        <a href="#latest">Latest News</a>
+        <a href="#categories">Categories</a>
+        <a href="#about">About</a>
+        <a href="#group">Our Group</a>
+        <a class="nav-cta" href="https://dewastimes.com/" target="_blank" rel="noopener noreferrer">Visit News Portal <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="dt-hero" id="home">
+      <div class="container dt-hero-grid">
+        <div class="dt-hero-copy reveal">
+          <span class="dt-kicker">DEWAS • MADHYA PRADESH</span>
+          <h1>Your City.<br><em>Your News.</em></h1>
+          <p>Dewas Times brings you the latest local news, events and important updates from Dewas city and district — all in one place.</p>
+          <div class="dt-actions">
+            <a class="btn dt-btn-primary" href="https://dewastimes.com/" target="_blank" rel="noopener noreferrer">Read Latest News <i class="fa-solid fa-arrow-right"></i></a>
+            <a class="btn dt-btn-outline" href="#latest">Explore Headlines</a>
+          </div>
+          <div class="dt-hero-meta">
+            <span><i class="fa-solid fa-location-dot"></i> Dewas City & District</span>
+            <span><i class="fa-solid fa-language"></i> Hindi News Updates</span>
+          </div>
+        </div>
+        <div class="dt-hero-visual reveal reveal-delay-2" aria-hidden="true">
+          <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+          <div class="hero-news-card">
+            <div class="hero-card-top"><span class="live-dot"></span> LOCAL NEWS • DEWAS</div>
+            <div class="hero-paper-name">DEWAS<br><span>TIMES</span></div>
+            <div class="hero-paper-line"></div>
+            <div class="hero-paper-head">The latest stories from your city</div>
+            <div class="hero-paper-lines"><i></i><i></i><i></i><i></i></div>
+            <div class="hero-paper-footer"><i class="fa-solid fa-location-dot"></i> Your city. Your voice.</div>
+          </div>
+          <div class="hero-floating-tag"><i class="fa-solid fa-bolt"></i> Stay informed</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="dt-breaking" aria-label="Dewas news update">
+      <div class="container dt-breaking-inner">
+        <span class="dt-breaking-label"><i class="fa-solid fa-bolt"></i> DEWAS UPDATE</span>
+        <p class="dt-breaking-text">Latest news and important updates from Dewas city and district.</p>
+      </div>
+    </section>
+
+    <section id="latest" class="section dt-news-section">
+      <div class="container">
+        <div class="dt-section-head reveal">
+          <div>
+            <span class="section-eyebrow">LATEST STORIES</span>
+            <h2>What's happening in Dewas</h2>
+            <p>Recent headlines from the Dewas Times news portal.</p>
+            <small id="news-feed-status" class="news-feed-status" aria-live="polite">Loading latest news…</small>
+          </div>
+          <div class="news-feed-actions">
+            <button class="news-refresh-btn" id="news-refresh" type="button"><i class="fa-solid fa-rotate"></i> Refresh</button>
+            <a class="dt-more" href="https://dewastimes.com/" target="_blank" rel="noopener noreferrer">View all news <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="dt-layout" id="news-feed-layout" aria-live="polite">
+          <article class="dt-featured news-loading-card">
+            <span class="dt-date">DEWAS • LATEST</span>
+            <h2>Loading the latest headlines…</h2>
+            <p>Recent news will appear here automatically.</p>
+            <a class="dt-read" href="https://dewastimes.com/" target="_blank" rel="noopener noreferrer">Open news portal <i class="fa-solid fa-arrow-right"></i></a>
+          </article>
+          <div class="dt-side" id="news-feed-side"></div>
+        </div>
+        <div class="dt-story-grid dt-story-grid-more" id="news-feed-more"></div>
+      </div>
+    </section>
+
+    <section id="categories" class="section dt-categories">
+      <div class="container">
+        <div class="dt-section-head reveal">
+          <div>
+            <span class="section-eyebrow">EXPLORE TOPICS</span>
+            <h2>News by category</h2>
+            <p>Browse the topics that matter to your city.</p>
+          </div>
+          <a class="dt-more" href="https://dewastimes.com/" target="_blank" rel="noopener noreferrer">Visit Dewas Times <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="dt-cat-grid">
+          <a class="dt-cat reveal" href="https://dewastimes.com/" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-city"></i><strong>Dewas City</strong></a>
+          <a class="dt-cat reveal reveal-delay-1" href="https://dewastimes.com/" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-shield-halved"></i><strong>Crime</strong></a>
+          <a class="dt-cat reveal reveal-delay-2" href="https://dewastimes.com/" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-graduation-cap"></i><strong>Education</strong></a>
+          <a class="dt-cat reveal reveal-delay-3" href="https://dewastimes.com/" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-trophy"></i><strong>Sports</strong></a>
+          <a class="dt-cat reveal" href="https://dewastimes.com/" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-om"></i><strong>Religion</strong></a>
+          <a class="dt-cat reveal reveal-delay-1" href="https://dewastimes.com/" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-heart-pulse"></i><strong>Health</strong></a>
+          <a class="dt-cat reveal reveal-delay-2" href="https://dewastimes.com/" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-building-shield"></i><strong>Administration & Police</strong></a>
+          <a class="dt-cat reveal reveal-delay-3" href="https://dewastimes.com/" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-newspaper"></i><strong>Local Updates</strong></a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section dt-about">
+      <div class="container dt-about-inner reveal">
+        <div>
+          <span class="section-eyebrow">ABOUT DEWAS TIMES</span>
+          <h2>Local stories.<br><em>Closer to home.</em></h2>
+        </div>
+        <div>
+          <p>Dewas Times is a local-news platform focused on Dewas city and district. Discover updates on education, sports, public life, health, religion, administration and more.</p>
+          <a class="dt-about-link" href="https://dewastimes.com/" target="_blank" rel="noopener noreferrer">Explore the news portal <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section dt-group" id="group">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-eyebrow">MAA CHAMUNDA GROUP</span>
+          <h2>Our group platforms</h2>
+          <p>Explore our specialist brands and services.</p>
+        </div>
+        <div class="company-grid">
+          <a class="company-card reveal" href="index.html">
+            <img src="images/logo maa chamunda.png" alt="Maa Chamunda Advertising logo" loading="lazy">
+            <div><span>MAIN COMPANY</span><h3>Maa Chamunda Advertising</h3><p>Advertising, branding, flex, vinyl, printing and publicity.</p></div><i class="fa-solid fa-arrow-right"></i>
+          </a>
+          <a class="company-card reveal reveal-delay-1" href="yajat-events.html">
+            <img src="images/yajat events logo.png" alt="Yajat Events logo" loading="lazy">
+            <div><span>SPECIALIST PLATFORM</span><h3>Yajat Events</h3><p>Corporate events, celebrations, live shows and event management.</p></div><i class="fa-solid fa-arrow-right"></i>
+          </a>
+          <a class="company-card reveal reveal-delay-2" href="y7-creations.html">
+            <img src="images/y7 creation logo.png" alt="Y7 Creations logo" loading="lazy">
+            <div><span>SPECIALIST COMPANY</span><h3>Y7 Creations Pvt. Ltd.</h3><p>Metal cutting, signage manufacturing and urban beautification.</p></div><i class="fa-solid fa-arrow-right"></i>
+          </a>
+          <a class="company-card active-card reveal reveal-delay-3" href="dewas-times.html">
+            <img src="images/dewas times logo.png" alt="Dewas Times logo" loading="lazy">
+            <div><span>MEDIA PLATFORM</span><h3>Dewas Times</h3><p>Local news, education, sports, crime, health and civic updates.</p></div><i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+    <img src="images/dewas times logoo.png" alt="Dewas Times logo" loading="lazy" width="200">
+        <p>Local News • Education • Sports • Crime • Health • Religion • Administration</p>
+      </div>
+      <div class="footer-meta"><strong>Dewas Times</strong><span>Local News • Local Voice • Local Focus</span><small>© 2026 Dewas Times. All rights reserved.</small></div>
+    </div>
+  </footer>
+  <script src="script.js" defer></script>
+  <script>
+  document.addEventListener("DOMContentLoaded", function () {
+    const toggle = document.querySelector(".menu-toggle");
+    const nav = document.querySelector(".primary-nav");
+    if (!toggle || !nav) return;
+
+    function closeMenu() {
+      nav.classList.remove("is-open");
+      toggle.setAttribute("aria-expanded", "false");
+      toggle.setAttribute("aria-label", "Open navigation");
+      toggle.innerHTML = '<i class="fa-solid fa-bars" aria-hidden="true"></i>';
+    }
+
+    toggle.addEventListener("click", function () {
+      const isOpen = nav.classList.toggle("is-open");
+      toggle.setAttribute("aria-expanded", String(isOpen));
+      toggle.setAttribute("aria-label", isOpen ? "Close navigation" : "Open navigation");
+      toggle.innerHTML = isOpen
+        ? '<i class="fa-solid fa-xmark" aria-hidden="true"></i>'
+        : '<i class="fa-solid fa-bars" aria-hidden="true"></i>';
+    });
+    nav.querySelectorAll("a").forEach(link => link.addEventListener("click", closeMenu));
+    document.addEventListener("keydown", event => { if (event.key === "Escape") closeMenu(); });
+    document.addEventListener("click", event => {
+      if (window.innerWidth <= 760 && nav.classList.contains("is-open") &&
+          !nav.contains(event.target) && !toggle.contains(event.target)) closeMenu();
+    });
+  });
+  </script>
+
+  <script>
+  (() => {
+    "use strict";
+    const RSS_URL = "https://dewastimes.com/feed/";
+    const CONVERTER_URL = "https://api.rss2json.com/v1/api.json?rss_url=" + encodeURIComponent(RSS_URL);
+    const REFRESH_EVERY_MS = 15 * 60 * 1000;
+    const PORTAL_URL = "https://dewastimes.com/";
+    const layout = document.getElementById("news-feed-layout");
+    const side = document.getElementById("news-feed-side");
+    const more = document.getElementById("news-feed-more");
+    const status = document.getElementById("news-feed-status");
+    const refreshButton = document.getElementById("news-refresh");
+    let isLoading = false;
+
+    function make(tag, className, text) {
+      const node = document.createElement(tag);
+      if (className) node.className = className;
+      if (text !== undefined && text !== null) node.textContent = text;
+      return node;
+    }
+    function safeArticleUrl(value) {
+      try {
+        const url = new URL(value);
+        if (url.protocol === "https:" && (url.hostname === "dewastimes.com" || url.hostname.endsWith(".dewastimes.com"))) return url.href;
+      } catch (_) {}
+      return PORTAL_URL;
+    }
+    function plainText(value) {
+      const parsed = new DOMParser().parseFromString(String(value || ""), "text/html");
+      return (parsed.body.textContent || "").replace(/\s+/g, " ").trim();
+    }
+    function articleDate(value) {
+      const date = new Date(value);
+      if (Number.isNaN(date.getTime())) return "Latest update";
+      return date.toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric" });
+    }
+    function addImage(card, item) {
+      const imageUrl = item.thumbnail || (item.enclosure && item.enclosure.link) || "";
+      if (!/^https:\/\//i.test(imageUrl)) return;
+      const img = make("img", "news-feed-image");
+      img.src = imageUrl;
+      img.alt = "";
+      img.loading = "lazy";
+      img.referrerPolicy = "no-referrer";
+      img.onerror = () => img.remove();
+      card.prepend(img);
+    }
+    function addStoryLink(parent, url, label, className) {
+      const link = make("a", className || "", label);
+      link.href = safeArticleUrl(url);
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      link.append(" ", make("i", "fa-solid fa-arrow-right"));
+      parent.appendChild(link);
+    }
+    function createFeatured(item) {
+      const card = make("article", "dt-featured reveal");
+      addImage(card, item);
+      const category = Array.isArray(item.categories) && item.categories.length ? item.categories[0] : "Dewas News";
+      card.appendChild(make("div", "dt-date", category + " • " + articleDate(item.pubDate)));
+      card.appendChild(make("h2", "", plainText(item.title)));
+      const description = plainText(item.description || item.content || "Latest news from Dewas Times.");
+      card.appendChild(make("p", "", description.slice(0, 260) + (description.length > 260 ? "…" : "")));
+      addStoryLink(card, item.link, "Read full story", "dt-read");
+      return card;
+    }
+    function createSideCard(item, index) {
+      const card = make("article", "dt-side-card reveal reveal-delay-" + (index + 1));
+      addImage(card, item);
+      const category = Array.isArray(item.categories) && item.categories.length ? item.categories[0] : "Dewas News";
+      card.appendChild(make("div", "dt-date", category + " • " + articleDate(item.pubDate)));
+      card.appendChild(make("h3", "", plainText(item.title)));
+      const description = plainText(item.description || item.content || "Read the latest report from Dewas Times.");
+      card.appendChild(make("p", "", description.slice(0, 150) + (description.length > 150 ? "…" : "")));
+      addStoryLink(card, item.link, "Read story", "");
+      return card;
+    }
+    function createSmallCard(item, index) {
+      const card = make("article", "dt-story reveal reveal-delay-" + (index % 3));
+      const body = make("div", "dt-story-body");
+      const category = Array.isArray(item.categories) && item.categories.length ? item.categories[0] : "Dewas News";
+      body.appendChild(make("span", "dt-story-tag", category));
+      body.appendChild(make("h3", "", plainText(item.title)));
+      const description = plainText(item.description || item.content || "Latest local news from Dewas.");
+      body.appendChild(make("p", "", description.slice(0, 125) + (description.length > 125 ? "…" : "")));
+      addStoryLink(body, item.link, "Read full story", "");
+      card.appendChild(body);
+      addImage(card, item);
+      return card;
+    }
+    function renderNews(items) {
+      const stories = items.filter(item => item && item.title && item.link).slice(0, 8);
+      if (!stories.length) throw new Error("No usable stories in feed.");
+      layout.replaceChildren();
+      side.replaceChildren();
+      more.replaceChildren();
+      layout.appendChild(createFeatured(stories[0]));
+      stories.slice(1, 3).forEach((item, index) => side.appendChild(createSideCard(item, index)));
+      stories.slice(3, 8).forEach((item, index) => more.appendChild(createSmallCard(item, index)));
+    }
+    function showError() {
+      layout.replaceChildren();
+      side.replaceChildren();
+      more.replaceChildren();
+      const fallback = make("div", "news-feed-empty");
+      fallback.appendChild(make("strong", "", "Live headlines are temporarily unavailable."));
+      fallback.appendChild(make("p", "", "Please visit the Dewas Times portal to read the latest reports."));
+      addStoryLink(fallback, PORTAL_URL, "Open Dewas Times", "");
+      layout.appendChild(fallback);
+    }
+    async function loadNews() {
+      if (isLoading) return;
+      isLoading = true;
+      if (refreshButton) refreshButton.disabled = true;
+      if (status) status.textContent = "Checking latest headlines…";
+      try {
+        const response = await fetch(CONVERTER_URL, { cache: "no-store" });
+        if (!response.ok) throw new Error("Feed request failed: " + response.status);
+        const data = await response.json();
+        if (data.status !== "ok" || !Array.isArray(data.items)) throw new Error("Invalid feed response.");
+        renderNews(data.items);
+        const updated = new Date().toLocaleTimeString("en-IN", { hour: "numeric", minute: "2-digit" });
+        if (status) status.textContent = "Last checked at " + updated + " • Source: Dewas Times";
+      } catch (error) {
+        showError();
+        if (status) status.textContent = "News feed temporarily unavailable. Please open the live portal.";
+      } finally {
+        isLoading = false;
+        if (refreshButton) refreshButton.disabled = false;
+      }
+    }
+    if (refreshButton) refreshButton.addEventListener("click", loadNews);
+    loadNews();
+    window.setInterval(loadNews, REFRESH_EVERY_MS);
+  })();
+  </script>
+  <script src="dewas-times.js" defer></script>
+</body>
+</html>
