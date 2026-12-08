@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://maa-chamunda-advertising.pages.dev/sitemap.xml
